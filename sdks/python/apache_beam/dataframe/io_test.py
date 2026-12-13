@@ -187,6 +187,7 @@ A     B
           dict(check_index=False)),
       ('html', dict(index_col=0), {}, {}, ['lxml']),
       ('excel', dict(index_col=0), {}, {}, ['openpyxl', 'xlrd']),
+      ('feather', {}, {}, {}, ['pyarrow']),
   ])
   # pylint: disable=dangerous-default-value
   def test_read_write(
